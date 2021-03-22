@@ -1,0 +1,1 @@
+Mr. Square. He is a basic square that exists in the middle of your screen. He likes to change colors but only if you follow the controls correctly. Please play with Mr. Square!
